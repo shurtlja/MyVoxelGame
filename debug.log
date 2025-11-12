@@ -1,0 +1,1 @@
+C:\Users\jakob\OneDrive\Desktop\MyVoxelGame\Camera\ThirdPersonCamera.cs(17,23): warning CS0414: The field 'ThirdPersonCamera._minDistance' is assigned but its value is never used [C:\Users\jakob\OneDrive\Desktop\MyVoxelGame\MyVoxelGame.csproj]
