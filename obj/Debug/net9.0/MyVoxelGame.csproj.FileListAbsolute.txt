@@ -32,3 +32,4 @@ C:\Users\jakob\OneDrive\Desktop\MyVoxelGame\obj\Debug\net9.0\refint\MyVoxelGame.
 C:\Users\jakob\OneDrive\Desktop\MyVoxelGame\obj\Debug\net9.0\MyVoxelGame.pdb
 C:\Users\jakob\OneDrive\Desktop\MyVoxelGame\obj\Debug\net9.0\MyVoxelGame.genruntimeconfig.cache
 C:\Users\jakob\OneDrive\Desktop\MyVoxelGame\obj\Debug\net9.0\ref\MyVoxelGame.dll
+C:\Users\Jakob\OneDrive\Desktop\MyVoxelGame\obj\Debug\net9.0\MyVoxelGame.sourcelink.json

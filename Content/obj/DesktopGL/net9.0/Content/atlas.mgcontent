@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <SourceFile>C:/Users/Jakob/OneDrive/Desktop/MyVoxelGame/Content/atlas.png</SourceFile>
+  <SourceFile>C:/Users/jakob/OneDrive/Desktop/MyVoxelGame/Content/atlas.png</SourceFile>
   <SourceTime>2025-11-11T18:11:46.7104324-07:00</SourceTime>
-  <DestFile>C:/Users/Jakob/OneDrive/Desktop/MyVoxelGame/Content/bin/DesktopGL/Content/atlas.xnb</DestFile>
-  <DestTime>2025-11-12T11:18:21.2027565-07:00</DestTime>
+  <DestFile>C:/Users/jakob/OneDrive/Desktop/MyVoxelGame/Content/bin/DesktopGL/Content/atlas.xnb</DestFile>
+  <DestTime>2025-11-13T12:22:08.7238168-07:00</DestTime>
   <Importer>TextureImporter</Importer>
   <ImporterTime>2025-10-20T08:25:32-06:00</ImporterTime>
   <Processor>TextureProcessor</Processor>

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MyVoxelGame")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+25aec71b9a1ebf99fb09eaaf13179ac7338b1a2c")]
 [assembly: System.Reflection.AssemblyProductAttribute("MyVoxelGame")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MyVoxelGame")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

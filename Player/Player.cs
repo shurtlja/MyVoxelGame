@@ -28,6 +28,8 @@ namespace MyVoxelGame.Player
             if (k.IsKeyDown(Keys.S)) move.Z -= 1;  // Backward
             if (k.IsKeyDown(Keys.A)) move.X -= 1;  // Strafe left
             if (k.IsKeyDown(Keys.D)) move.X += 1;  // Strafe right
+            if (k.IsKeyDown(Keys.Space)) move.Y += 1; // Up
+            if (k.IsKeyDown(Keys.LeftShift)) move.Y -= 1; // Down
             if (move != Vector3.Zero)
                 move.Normalize();
 

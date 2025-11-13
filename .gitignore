@@ -1,0 +1,28 @@
+# Build outputs
+/bin/
+/obj/
+/Debug/
+/Release/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+
+# Rider
+.idea/
+
+# MonoGame content pipeline outputs
+Content/bin/
+Content/obj/
+
+# NuGet
+*.nupkg
+packages/
+
+# Others
+*.log
+debug.log

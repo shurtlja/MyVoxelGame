@@ -4,7 +4,7 @@
   <Platform>DesktopGL</Platform>
   <Config />
   <SourceFiles>
-    <File>C:/Users/Jakob/OneDrive/Desktop/MyVoxelGame/Content/atlas.png</File>
+    <File>C:/Users/jakob/OneDrive/Desktop/MyVoxelGame/Content/atlas.png</File>
   </SourceFiles>
   <DestFiles>
     <File xsi:nil="true" />

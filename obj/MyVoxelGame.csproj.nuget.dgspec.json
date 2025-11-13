@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Jakob\\OneDrive\\Desktop\\MyVoxelGame\\MyVoxelGame.csproj": {}
+    "C:\\Users\\jakob\\OneDrive\\Desktop\\MyVoxelGame\\MyVoxelGame.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Jakob\\OneDrive\\Desktop\\MyVoxelGame\\MyVoxelGame.csproj": {
+    "C:\\Users\\jakob\\OneDrive\\Desktop\\MyVoxelGame\\MyVoxelGame.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Jakob\\OneDrive\\Desktop\\MyVoxelGame\\MyVoxelGame.csproj",
+        "projectUniqueName": "C:\\Users\\jakob\\OneDrive\\Desktop\\MyVoxelGame\\MyVoxelGame.csproj",
         "projectName": "MyVoxelGame",
-        "projectPath": "C:\\Users\\Jakob\\OneDrive\\Desktop\\MyVoxelGame\\MyVoxelGame.csproj",
+        "projectPath": "C:\\Users\\jakob\\OneDrive\\Desktop\\MyVoxelGame\\MyVoxelGame.csproj",
         "packagesPath": "C:\\Users\\jakob\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Jakob\\OneDrive\\Desktop\\MyVoxelGame\\obj\\",
+        "outputPath": "C:\\Users\\jakob\\OneDrive\\Desktop\\MyVoxelGame\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\jakob\\AppData\\Roaming\\NuGet\\NuGet.Config"

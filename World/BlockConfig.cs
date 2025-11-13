@@ -20,33 +20,33 @@ namespace MyVoxelGame.World
                 BlockType.Grass, new BlockUVs
                 {
                     Top = 0,    // Tile 0 (top left of atlas)
-                    Bottom = 1, // Tile 1
-                    Left = 1,   // Tile 1 (sides)
-                    Right = 1,  // Tile 1
-                    Front = 1,  // Tile 1
-                    Back = 1    // Tile 1
+                    Bottom = 2, // Tile 1
+                    Left = 3,   // Tile 1 (sides)
+                    Right = 3,  // Tile 1
+                    Front = 3,  // Tile 1
+                    Back = 3    // Tile 1
                 }
             },
             {
                 BlockType.Dirt, new BlockUVs
                 {
-                    Top = 1,    // Tile 1
-                    Bottom = 1, // Tile 1
-                    Left = 1,   // Tile 1
-                    Right = 1,  // Tile 1
-                    Front = 1,  // Tile 1
-                    Back = 1    // Tile 1
+                    Top = 2,    // Tile 1
+                    Bottom = 2, // Tile 1
+                    Left = 2,   // Tile 1
+                    Right = 2,  // Tile 1
+                    Front = 2,  // Tile 1
+                    Back = 2    // Tile 1
                 }
             },
             {
                 BlockType.Stone, new BlockUVs
                 {
-                    Top = 2,    // Tile 2
-                    Bottom = 2, // Tile 2
-                    Left = 2,   // Tile 2
-                    Right = 2,  // Tile 2
-                    Front = 2,  // Tile 2
-                    Back = 2    // Tile 2
+                    Top = 1,    // Tile 2
+                    Bottom = 1, // Tile 2
+                    Left = 1,   // Tile 2
+                    Right = 1,  // Tile 2
+                    Front = 1,  // Tile 2
+                    Back = 1    // Tile 2
                 }
             },
             {
@@ -94,14 +94,34 @@ namespace MyVoxelGame.World
             const int TilesPerRow = 16;
             float step = 1f / TilesPerRow;
             float u = (tileIndex % TilesPerRow) * step;
-            float v = 0f; // all tiles in one row
-
+            float v = (tileIndex / TilesPerRow) * step; // handle multi-row atlases
             return new[]
             {
                 new Vector2(u, v),                    // bottom-left
                 new Vector2(u + step, v),             // bottom-right
                 new Vector2(u + step, v + step),      // top-right
                 new Vector2(u, v + step)              // top-left
+            };
+        }
+
+        /// <summary>
+        /// Return the tile index used for a given block face.
+        /// Useful for greedy meshing decisions.
+        /// </summary>
+        public static int GetFaceTileIndex(BlockType blockType, Face face)
+        {
+            if (!BlockUVMap.TryGetValue(blockType, out var uvs))
+                uvs = BlockUVMap[BlockType.Stone];
+
+            return face switch
+            {
+                Face.Top => uvs.Top,
+                Face.Bottom => uvs.Bottom,
+                Face.Left => uvs.Left,
+                Face.Right => uvs.Right,
+                Face.Front => uvs.Front,
+                Face.Back => uvs.Back,
+                _ => 0
             };
         }
 

@@ -1,0 +1,7 @@
+# MyVoxelGame
+
+Small MonoGame voxel project.
+
+Build with:
+dotnet build
+dotnet run
